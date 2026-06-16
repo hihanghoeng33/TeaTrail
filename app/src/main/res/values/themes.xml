@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base launch theme. The real UI theming is handled by Compose (see ui/theme). -->
+    <style name="Theme.TeaTrail" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FDFBF7</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
