@@ -116,3 +116,12 @@ Manifest (already in `app/src/main/AndroidManifest.xml`):
 
 The scanner uses `ScanContract` from zxing-android-embedded, which requests the
 camera permission at runtime on first use.
+
+# Blog URL
+https://ppb-ardanatha.blogspot.com/2026/06/aplikasi-member-dan-admin-teatrail.html
+
+# Presentation
+https://docs.google.com/presentation/d/1qIoQPWdW8KJdJ54n_stgUGGdodoLDkTh/edit?usp=sharing&ouid=105531055247687818849&rtpof=true&sd=true
+
+# YouTube
+
